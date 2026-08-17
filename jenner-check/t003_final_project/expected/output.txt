@@ -1,0 +1,27 @@
+                                                       Table 1.1
+                              Demographic and Baseline Characteristics by Treatment Group
+                                                 Randomized Population
+
+                                                    Placebo                         Active Treatment                All Patients
+                                                    (N =       10)                  (N =       20)                  (N =       30)
+Age (years)                                                                                                                                       
+N                                                   10                              20                              30                            
+Mean                                                41.4                            40.6                            40.9                          
+Standard Deviation                                  20.85                           18.55                           18.99                         
+Minimum                                             17.6                            14.5                            14.5                          
+Maximum                                             72.3                            73.2                            73.2                          
+Age groups                                                                                                                                        
+<= 18 years                                         1 (10.0%)                       3 (15.0%)                       4 (13.3%)                     
+18 to 65 years                                      8 (80.0%)                       14 (70.0%)                      22 (73.3%)                    
+>= 65 years                                         1 (10.0%)                       3 (15.0%)                       4 (13.3%)                     
+Gender                                                                                                                                            
+Male                                                7 (70.0%)                       10 (50.0%)                      17 (56.7%)                    
+Female                                              3 (30.0%)                       10 (50.0%)                      13 (43.3%)                    
+Race                                                                                                                                              
+Asian                                               1 (10.0%)                       4 (20.0%)                       5 (16.7%)                     
+Black                                               3 (30.0%)                       4 (20.0%)                       7 (23.3%)                     
+Hispanic                                            1 (10.0%)                       4 (20.0%)                       5 (16.7%)                     
+White                                               4 (40.0%)                       6 (30.0%)                       10 (33.3%)                    
+Other                                               1 (10.0%)                       2 (10.0%)                       3 (10.0%)
+
+Note: Percentages are based on the number of non-missing values in each treatment group.

@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T10:15:00Z",
+  "_captured_run_id": "r_5331ecefaa86490889483006adc73067",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote patients (20 rows, 7 columns).",
+    "NOTE: Wrote patients (20 rows, 10 columns).",
+    "NOTE: Output dataset pat_age has 5 observations and 4 variables.",
+    "NOTE: Output dataset pat_sex has 10 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

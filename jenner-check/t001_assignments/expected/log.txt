@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA patients
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote patients (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA patients
+
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote patients (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=patients
+
+NOTE: Read 20 rows from patients.
+NOTE: Wrote patients (20 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset pat_age has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset pat_sex has 10 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=pat_age
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: PROC PRINT data=pat_sex
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables

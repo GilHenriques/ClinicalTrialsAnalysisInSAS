@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_final_project",
+  "source_file": "final_project.sas",
+  "source_blob_sha": "c5058134d5aca85db8b692b107f6ff64b6dc6696",
+  "source_commit": "b67080a9afb1aa38046eeb6334e16808979301d2",
+  "notes": "The course's final project: an extended version of the Table 1 report (t_demog.sas) that adds an age-group section (<=18 / 18-65 / >=65) via PROC FREQ crosstabs, alongside age/gender/race. PROC IMPORT of project-demog.xlsx (hardcoded SAS Studio path) replaced with an inline DATA step carrying a 30-row sample matching the same columns, drawn directly from the repo's own project-demog.xlsx. All downstream logic unmodified."
+}
