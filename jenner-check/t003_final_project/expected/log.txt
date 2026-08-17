@@ -1,0 +1,157 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA demog
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote demog (30 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demog1
+
+
+NOTE: Read 30 rows from demog.
+NOTE: Wrote demog1 (60 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=demog1
+
+NOTE: Read 60 rows from demog1.
+NOTE: Wrote demog1 (60 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset agestats has 15 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA agestats
+
+
+NOTE: Read 15 rows from agestats.
+NOTE: Wrote agestats (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA agestats
+
+
+NOTE: Read 15 rows from agestats.
+NOTE: Wrote agestats (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demog2
+
+
+NOTE: Read 60 rows from demog1.
+NOTE: Wrote demog2 (60 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset agegstats has 9 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA agegstats
+
+
+NOTE: Read 9 rows from agegstats.
+NOTE: Wrote agegstats (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT genfmt defined (2 ranges).
+NOTE: DATA demog3
+
+
+NOTE: Read 60 rows from demog2.
+NOTE: Wrote demog3 (60 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset genderstats has 6 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA genderstats
+
+
+NOTE: Read 6 rows from genderstats.
+NOTE: Wrote genderstats (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT racefmt defined (5 ranges).
+NOTE: DATA demog4
+
+
+NOTE: Read 60 rows from demog3.
+NOTE: Wrote demog4 (60 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset racestats has 15 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA racestats
+
+
+NOTE: Read 15 rows from racestats.
+NOTE: Wrote racestats (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA allstats
+
+
+NOTE: Read 15 rows from agestats.
+NOTE: Read 9 rows from agegstats.
+NOTE: Read 6 rows from genderstats.
+NOTE: Read 15 rows from racestats.
+NOTE: Wrote allstats (45 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=allstats
+
+NOTE: Read 45 rows from allstats.
+NOTE: Wrote allstats (45 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=allstats
+
+NOTE: Created 15 rows.
+NOTE: Output written to /tmp/work/r_b193c0bfd7114fc1b3bc2b1d7cef253e/work/94805f26-2a27-477b-99f2-7ccd70ba3395/t_allstats.avro.
+NOTE: DATA final
+
+
+NOTE: Read 15 rows from t_allstats.
+NOTE: Wrote final (19 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=final
+
+NOTE: Read 19 rows from final.
+NOTE: Wrote final (19 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable PLACEBO =       10
+NOTE: Macro variable ACTIVE =       20
+NOTE: Macro variable TOTAL =       30
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Table 1.1.
+NOTE: Option TITLE2 changed to Demographic and Baseline Characteristics by Treatment Group.
+NOTE: Option TITLE3 changed to Randomized Population.
+NOTE: Option FOOTNOTE changed to Note: Percentages are based on the number of non-missing values in each treatment group..
+NOTE: PROC REPORT data=final
+
+NOTE: PROC REPORT output 19 observations with 6 variables.
+
+NOTE: Read 19 rows from final.
+NOTE: Wrote (console) (19 rows, 6 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

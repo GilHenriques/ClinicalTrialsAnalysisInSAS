@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-17T10:20:00Z",
+  "_captured_run_id": "r_b193c0bfd7114fc1b3bc2b1d7cef253e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote demog (30 rows, 8 columns).",
+    "NOTE: Wrote demog1 (60 rows, 11 columns).",
+    "NOTE: Output dataset agestats has 15 observations and 5 variables.",
+    "NOTE: Output dataset agegstats has 9 observations and 6 variables.",
+    "NOTE: Output dataset genderstats has 6 observations and 6 variables.",
+    "NOTE: Output dataset racestats has 15 observations and 6 variables.",
+    "NOTE: PROC REPORT output 19 observations with 6 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "Standard Deviation",
+    "18 to 65 years",
+    "Female",
+    "Hispanic"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignments",
+  "source_file": "assignments.sas",
+  "source_blob_sha": "71f2dd93eeb1df9dab844595675454aa4fede954",
+  "source_commit": "b67080a9afb1aa38046eeb6334e16808979301d2",
+  "notes": "Course assignments 1-3: import patient demographics (Name/Sex/Height/Weight/DOB), compute Age from DOB, PROC MEANS overall and by Sex. PROC IMPORT of Patients.xlsx (hardcoded SAS Studio path) replaced with an inline DATA step carrying the repo's own 20-row Patients.xlsx sample. Added a trailing PROC PRINT of the two PROC MEANS OUTPUT datasets so the bundle produces observable listing output (original script only wrote OUTPUT OUT= datasets silently). Age is computed from today(), so exact values drift daily; expected.json pins only structural facts (row/column counts), not the numeric ages."
+}
